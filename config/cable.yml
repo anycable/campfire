@@ -1,6 +1,5 @@
 default: &default
-  adapter: redis
-  url: redis://localhost:6379
+  adapter: any_cable
 
 development:
   <<: *default

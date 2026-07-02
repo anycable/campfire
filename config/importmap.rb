@@ -16,3 +16,8 @@ pin_all_from "app/javascript/controllers", under: "controllers"
 pin_all_from "app/javascript/helpers", under: "helpers"
 pin_all_from "app/javascript/models", under: "models"
 pin_all_from "vendor/javascript/languages", under: "languages"
+pin "@anycable/turbo-stream", to: "@anycable--turbo-stream.js" # @0.8.1
+pin "@anycable/web", to: "@anycable--web.js" # @1.1.1
+pin "@hotwired/turbo", to: "@hotwired--turbo.js" # @8.0.23
+pin "@anycable/core", to: "@anycable--core.js" # @1.1.6
+pin "nanoevents" # @9.1.0

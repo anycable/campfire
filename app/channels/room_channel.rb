@@ -1,7 +1,9 @@
 class RoomChannel < ApplicationCable::Channel
+  state_attr_accessor :room
+
   def subscribed
-    if @room = find_room
-      stream_for @room
+    if self.room = find_room
+      stream_for room
     else
       reject
     end

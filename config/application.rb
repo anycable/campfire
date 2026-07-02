@@ -16,5 +16,9 @@ module Campfire
 
     # Fallback to English if translation key is missing
     config.i18n.fallbacks = true
+
+    # Use AnyCable secret to sign Turbo Streams
+    # https://docs.anycable.io/guides/hotwire?id=rails-applications
+    config.turbo.signed_stream_verifier_key = AnyCable.config.secret
   end
 end

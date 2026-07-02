@@ -45,6 +45,9 @@ gem "kredis"
 gem "platform_agent"
 gem "thruster"
 
+gem "openssl"
+gem "anycable-rails", path: "../anycable-rails"
+
 group :development, :test do
   gem "debug"
   gem "rubocop-rails-omakase", require: false
